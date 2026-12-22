@@ -1,0 +1,18 @@
+ 
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <url>
+    <loc>https://superstoreindia.netlify.app/</loc>
+
+    <image:image>
+      <image:loc>https://res.cloudinary.com/dgugrfacv/image/upload/gvpwgv6cfnybflv4qz1w</image:loc>
+      <image:title>Cloudinary Image Test</image:title>
+      <image:caption>Publicly hosted Cloudinary test image</image:caption>
+    </image:image>
+
+  </url>
+
+</urlset>

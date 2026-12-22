@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://superstoreindia.netlify.app/image-sitemap.xml
