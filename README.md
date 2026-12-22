@@ -1,2 +1,0 @@
-# sign-bazar
-INDIAN MARKET
